@@ -235,8 +235,8 @@ Before submitting a pull request to one of our core desktop applications, make s
 
 ```bash
 dotnet restore
-dotnet build
-dotnet test
+dotnet build PocketMC.Desktop.sln
+dotnet test PocketMC.Desktop.sln
 ```
 
 For major structural changes, please open an issue first to discuss the design.
