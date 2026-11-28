@@ -1,276 +1,122 @@
 <div align="center">
 
-<!-- PocketMC Logo -->
+<img src="assets/logo.png" alt="PocketMC" width="140" />
 
-<img src="assets/logo.png" alt="PocketMC Logo" width="130" />
+# PocketMC
 
-### Local-first Minecraft server management, without the terminal mess.
+**Local-first Minecraft server management, without the terminal mess.**
 
-PocketMC builds open-source desktop apps and ecosystem tooling to create, run, monitor, back up, and share Minecraft servers from your own device across Windows, Linux, and macOS.
+Create, run, customize, monitor, back up, and share Minecraft servers on your own hardware.
 
-<br />
+[![Windows](https://img.shields.io/badge/Download-Windows-0078D4?style=for-the-badge&logo=windows&logoColor=white)](https://github.com/PocketMC/pocket-mc-windows/releases/latest)
+[![Linux](https://img.shields.io/badge/Download-Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)](https://github.com/PocketMC/pocket-mc-linux-mac/releases)
+[![macOS](https://img.shields.io/badge/Download-macOS-555555?style=for-the-badge&logo=apple&logoColor=white)](https://github.com/PocketMC/pocket-mc-linux-mac/releases)
 
-[![PocketMC Windows](https://img.shields.io/badge/PocketMC-Windows-0078D4?style=for-the-badge&logo=windows&logoColor=white)](https://github.com/PocketMC/pocket-mc-windows)
-[![PocketMC Linux & macOS](https://img.shields.io/badge/PocketMC-Linux%20%26%20macOS-FCC624?style=for-the-badge&logo=linux&logoColor=black)](https://github.com/PocketMC/pocket-mc-linux-mac)
-[![Website](https://img.shields.io/badge/Website-Live-22C55E?style=for-the-badge&logo=githubpages&logoColor=white)](https://pocketmc.github.io/pocket-mc-website/)
-[![Discord](https://img.shields.io/badge/Discord-Community-5865F2?style=for-the-badge&logo=discord&logoColor=white)](https://discord.gg/mWdMr8Mc2m)
-[![License](https://img.shields.io/github/license/PocketMC/pocket-mc-windows?style=for-the-badge&logo=opensourceinitiative&logoColor=white)](https://github.com/PocketMC/pocket-mc-windows/blob/master/LICENSE)
+[Website](https://pocketmc.github.io/pocket-mc-website/) · [Discord](https://discord.gg/mWdMr8Mc2m) · [Reddit](https://www.reddit.com/r/PocketMC/) · [YouTube](https://www.youtube.com/@OfficialPocketMC) · [Support us](https://www.buymeacoffee.com/sahaj33)
 
-<br />
-
-![C#](https://img.shields.io/badge/C%23-512BD4?style=flat-square&logo=dotnet&logoColor=white)
-![.NET 8](https://img.shields.io/badge/.NET-8.0-512BD4?style=flat-square&logo=dotnet&logoColor=white)
-![WPF](https://img.shields.io/badge/WPF-Windows-0078D4?style=flat-square&logo=windows&logoColor=white)
-![Avalonia UI](https://img.shields.io/badge/AvaloniaUI-Cross--Platform-FCC624?style=flat-square&logo=linux&logoColor=black)
-![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
-![Tailwind CSS](https://img.shields.io/badge/Tailwind-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white)
+[![Windows release](https://img.shields.io/github/v/release/PocketMC/pocket-mc-windows?style=flat-square&label=Windows)](https://github.com/PocketMC/pocket-mc-windows/releases)
+[![Linux and macOS releases](https://img.shields.io/github/v/release/PocketMC/pocket-mc-linux-mac?style=flat-square&label=Linux%20%26%20macOS)](https://github.com/PocketMC/pocket-mc-linux-mac/releases)
+[![MIT license](https://img.shields.io/github/license/PocketMC/pocket-mc-windows?style=flat-square)](https://github.com/PocketMC/pocket-mc-windows/blob/master/LICENSE)
 
 </div>
 
 ---
 
-## What is PocketMC?
+## Your hardware. Your servers. Your worlds.
 
-**PocketMC** is an open-source organization focused on making Minecraft server hosting easier, safer, and more visual for everyday players, creators, and small communities.
+PocketMC is an independent open-source project building desktop tools for Minecraft players, server owners, and communities. It brings server setup, runtime management, networking, add-ons, and day-to-day administration into one graphical application.
 
-Instead of wrestling with manual Java installations, terminal windows, port forwarding, reverse proxies, and unmonitored scripts, PocketMC provides native desktop applications for **Windows**, **Linux**, and **macOS** that turn hosting into a clean, guided workflow.
+PocketMC is **not a cloud hosting service or Minecraft client launcher**. Your servers run on your machine, with optional integrations for public connectivity, remote administration, and off-site backups.
 
-PocketMC is built for people who want full ownership and control of local hosting with the convenience and safety of a modern desktop app.
+## Choose your platform
 
----
+| | Windows | Linux & macOS |
+| :--- | :--- | :--- |
+| Application | [PocketMC Windows](https://github.com/PocketMC/pocket-mc-windows) | [PocketMC Linux & macOS](https://github.com/PocketMC/pocket-mc-linux-mac) |
+| Platforms | Windows 10 (1809+) / 11, x64 | Linux x64; macOS Apple Silicon / Intel |
+| Desktop framework | C# / .NET 8 / WPF | C# / .NET 8 / Avalonia UI |
+| Installation | Windows setup executable | Universal installer, Linux archives, macOS DMG / ZIP |
+| Downloads | [Latest release](https://github.com/PocketMC/pocket-mc-windows/releases/latest) | [Releases & packages](https://github.com/PocketMC/pocket-mc-linux-mac/releases) |
+| Documentation | [Windows guide](https://github.com/PocketMC/pocket-mc-windows#readme) | [Linux & macOS guide](https://github.com/PocketMC/pocket-mc-linux-mac#readme) |
 
-## Built For
+The Windows application is the reference experience for the cross-platform project. Consult each platform's release notes for current feature availability and limitations.
 
-<table>
-<tr>
-<td width="33%" align="center">
+## Supported Minecraft server software
 
-### Players
+| Java Edition | Bedrock Edition | Cross-play |
+| :--- | :--- | :--- |
+| Vanilla, Paper, Fabric, Forge, NeoForge | Bedrock Dedicated Server, PocketMine-MP | Geyser + Floodgate on compatible Java servers |
 
-Host a server for friends without becoming an accidental system administrator.
+## What you can do with PocketMC
 
-</td>
-<td width="33%" align="center">
+The Windows application provides the following capabilities; Linux and macOS availability may vary by release.
 
-### Server Owners
-
-Manage Java, Bedrock, plugins, mods, cross-play, backups, and logs from one place.
-
-</td>
-<td width="33%" align="center">
-
-### Builders & Devs
-
-Contribute to open-source server tooling designed around real local workflows.
-
-</td>
-</tr>
-</table>
-
----
-
-## Ecosystem Applications
-
-### 🖥️ Native Desktop Managers
-
-<table>
-<tr>
-<td width="120" align="center">
-  <a href="https://github.com/PocketMC/pocket-mc-windows">
-    <img src="assets/logo.png" width="90" alt="PocketMC Windows Logo" />
-  </a>
-</td>
-<td>
-
-### [PocketMC Windows](https://github.com/PocketMC/pocket-mc-windows)
-Native WPF & .NET 8 desktop application to locally host, run, update, monitor, and manage Minecraft Java and Bedrock servers on Windows.
-
-![Windows](https://img.shields.io/badge/Windows-10%20%2F%2011-0078D4?style=flat-square&logo=windows&logoColor=white)
-![.NET 8](https://img.shields.io/badge/.NET-8.0-512BD4?style=flat-square&logo=dotnet&logoColor=white)
-![WPF](https://img.shields.io/badge/UI-WPF-512BD4?style=flat-square)
-![MIT](https://img.shields.io/github/license/PocketMC/pocket-mc-windows?style=flat-square)
-
-</td>
-</tr>
-<tr>
-<td width="120" align="center">
-  <a href="https://github.com/PocketMC/pocket-mc-linux-mac">
-    <img src="assets/logo.png" width="90" alt="PocketMC Linux & macOS Logo" />
-  </a>
-</td>
-<td>
-
-### [PocketMC Linux & macOS](https://github.com/PocketMC/pocket-mc-linux-mac)
-Native cross-platform manager built with Avalonia UI and .NET 8 for Linux (AppImage / Flatpak / Tarball) and macOS (Apple Silicon M1-M4 & Intel).
-
-![Linux](https://img.shields.io/badge/Linux-AppImage%20%7C%20Flatpak-FCC624?style=flat-square&logo=linux&logoColor=black)
-![macOS](https://img.shields.io/badge/macOS-Apple%20Silicon%20%7C%20Intel-000000?style=flat-square&logo=apple&logoColor=white)
-![Avalonia](https://img.shields.io/badge/UI-AvaloniaUI-FCC624?style=flat-square)
-![MIT](https://img.shields.io/github/license/PocketMC/pocket-mc-linux-mac?style=flat-square)
-
-</td>
-</tr>
-</table>
-
----
-
-### 🌐 Web & Infrastructure Services
-
-<table>
-<tr>
-<td width="120" align="center">
-  <a href="https://github.com/PocketMC/pocket-mc-website">
-    <img src="assets/logo.png" width="90" alt="PocketMC Website Logo" />
-  </a>
-</td>
-<td>
-
-### [PocketMC Website](https://github.com/PocketMC/pocket-mc-website)
-The official landing page and web frontend for the PocketMC ecosystem. Built with React 19, TypeScript, Vite, Framer Motion, and Tailwind CSS.
-
-![React](https://img.shields.io/badge/React-19-20232A?style=flat-square&logo=react&logoColor=61DAFB)
-![Vite](https://img.shields.io/badge/Vite-646CFF?style=flat-square&logo=vite&logoColor=white)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
-![Tailwind](https://img.shields.io/badge/Tailwind-v4-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white)
-
-</td>
-</tr>
-<tr>
-<td width="120" align="center">
-  <img src="assets/logo.png" width="90" alt="PocketMC Services Logo" />
-</td>
-<td>
-
-### Core Backend & Services
-* **[`pocket-mc-proxy`](https://github.com/PocketMC/pocket-mc-proxy):** Stateless ASP.NET Core proxy for Playit.gg agent provisioning and Google Drive OAuth token exchanges without exposing developer secrets.
-* **[`pocketmc-welcome-bot`](https://github.com/PocketMC/pocketmc-welcome-bot):** Discord community onboarding, account linking, and Remote Control DM integration bot.
-* **[`pocket-mc-telemetry`](https://github.com/PocketMC/pocket-mc-telemetry):** Ecosystem diagnostics and anonymous application telemetry service.
-
-</td>
-</tr>
-</table>
-
-<div align="center">
-
-[![Open Website](https://img.shields.io/badge/Open%20PocketMC%20Website-22C55E?style=for-the-badge&logo=googlechrome&logoColor=white)](https://pocketmc.github.io/pocket-mc-website/)
-
-</div>
-
----
-
-## Features Overview
-
-| Feature Area | Capabilities |
+| Feature | Capabilities |
 | :--- | :--- |
-| **Server Creation & Lifecycle** | Isolated server instances for Java & Bedrock, version selection, graceful shutdown (RCON + stream fallback), auto-restart on crash, port conflict detection. |
-| **Managed Runtimes** | Automatic Adoptium Java provisioning (**Java 8, 11, 17, 21, 25**) based on Minecraft version requirements, plus app-managed PHP 8.2 runtime for PocketMine-MP. Zero system-wide Java headaches. |
-| **Supported Engines** | **Java:** Vanilla, Paper, Fabric, Forge, NeoForge.<br>**Bedrock:** Bedrock Dedicated Server (BDS), PocketMine-MP.<br>**Cross-play:** Geyser + Floodgate auto-setup. |
-| **Public Tunnels & Sharing** | Built-in Playit.gg agent provisioning and Cloudflare Quick Tunnels for instant sharing without manual port forwarding. |
-| **Mod & Add-on Marketplace** | Direct search and installation from Modrinth, CurseForge, Poggit, and Bedrock pack ingestion (`.mcpack`, `.mcaddon`). |
-| **Backups & Cloud Replication** | Manual and scheduled local ZIP backups with RCON save-sync, plus automatic cloud upload to **Google Drive**, **Dropbox**, and **OneDrive**. |
-| **Remote Web Dashboard** | Password-authenticated web dashboard accessible on desktop and mobile with QR code pairing, live console streaming, and player management. |
-| **AI Session Summaries** | AI-generated session summaries from server logs using Gemini, OpenAI, Claude, Mistral, Groq, or Ollama local endpoints. |
+| Server management | Isolated instances, managed Java and PHP runtimes, existing server imports, portable exports, scheduled restarts, crash recovery |
+| Live monitoring | CPU, RAM and player metrics, searchable console, persistent logs and diagnostics |
+| Multiplayer networking | Playit.gg game tunnels, port conflict detection, interactive ports map, Geyser/Floodgate and Simple Voice Chat integration |
+| Mods & plugins | Modrinth, CurseForge, Poggit, modpacks, Bedrock packs, compatibility checks and dependency resolution |
+| World protection | Scheduled and manual backups, integrity checks, staged restore, Google Drive, Dropbox and OneDrive replication |
+| Version updates | Compatibility checks, staged updates, pre-update snapshots and rollback |
+| Remote administration | Mobile-friendly web dashboard, live console, players, files, backups, granular user permissions, QR pairing and optional HTTPS tunnels |
+| AI intelligence | Session summaries and crash analysis with supported AI providers, including local Ollama models |
+| Desktop experience | Custom themes, accent colors, wallpapers, notifications, tray integration and Discord Rich Presence |
 
----
-
-## Repository Directory
-
-| Repository | Description | Tech Stack | Status |
-| :--- | :--- | :--- | :--- |
-| [`pocket-mc-windows`](https://github.com/PocketMC/pocket-mc-windows) | Native Windows desktop app for Minecraft server management | C#, .NET 8, WPF, Velopack | ![Active](https://img.shields.io/badge/Status-Active-22C55E?style=flat-square) |
-| [`pocket-mc-linux-mac`](https://github.com/PocketMC/pocket-mc-linux-mac) | Native Linux & macOS desktop manager | C#, .NET 8, Avalonia UI | ![Active](https://img.shields.io/badge/Status-Active-22C55E?style=flat-square) |
-| [`pocket-mc-website`](https://github.com/PocketMC/pocket-mc-website) | Official website and landing page | React 19, TypeScript, Vite, Tailwind | ![Active](https://img.shields.io/badge/Status-Active-22C55E?style=flat-square) |
-| [`pocket-mc-proxy`](https://github.com/PocketMC/pocket-mc-proxy) | Stateless API proxy for Playit.gg & Google Drive OAuth | C#, ASP.NET Core, Docker | ![Active](https://img.shields.io/badge/Status-Active-22C55E?style=flat-square) |
-| [`pocketmc-welcome-bot`](https://github.com/PocketMC/pocketmc-welcome-bot) | Discord community onboarding & Remote Control notification bot | Python, discord.py | ![Active](https://img.shields.io/badge/Status-Active-22C55E?style=flat-square) |
-| [`pocket-mc-telemetry`](https://github.com/PocketMC/pocket-mc-telemetry) | Ecosystem telemetry and diagnostics service | JavaScript / Node.js | ![Active](https://img.shields.io/badge/Status-Active-22C55E?style=flat-square) |
-| [`.github`](https://github.com/PocketMC/.github) | Organization profile README & community configurations | Markdown, GitHub Actions | ![Config](https://img.shields.io/badge/Status-Config-3B82F6?style=flat-square) |
-
----
-
-## Design Principles
-
-<table>
-<tr>
-<td width="50%">
-
-### Local-first
-
-Your servers, worlds, backups, logs, configs, and runtimes stay on your own machine in the directory you select.
-
-</td>
-<td width="50%">
-
-### Practical over flashy
-
-PocketMC focuses on real server workflows and state visibility, not decorative dashboards pretending to be productivity tools.
-
-</td>
-</tr>
-<tr>
-<td width="50%">
-
-### Safe by default
-
-Backups, restores, path handling, locked files, provider failures, and update flows are treated with high safety standards.
-
-</td>
-<td width="50%">
-
-### Beginner-friendly, technical-ready
-
-Simple enough for casual players hosting for friends, yet flexible enough for power users configuring custom JVM flags and ports.
-
-</td>
-</tr>
-</table>
-
----
-
-## Contributing
-
-PocketMC welcomes community contributions across all repositories.
-
-Before submitting a pull request to one of our core desktop applications, make sure to verify build and test passes:
-
-```bash
-dotnet restore
-dotnet build PocketMC.Desktop.sln
-dotnet test PocketMC.Desktop.sln
-```
-
-For major structural changes, please open an issue first to discuss the design.
+### See PocketMC in action
 
 <div align="center">
 
-[![Read Contributing Guide](https://img.shields.io/badge/Read-CONTRIBUTING.md-0EA5E9?style=for-the-badge&logo=github&logoColor=white)](https://github.com/PocketMC/pocket-mc-windows/blob/master/CONTRIBUTING.md)
+<a href="https://github.com/PocketMC/pocket-mc-windows#screenshots">
+<img src="https://raw.githubusercontent.com/PocketMC/pocket-mc-windows/master/docs/assets/screenshots/screenshot-dashboard.png" alt="PocketMC Windows dashboard" width="850" />
+</a>
+
+<sub>Windows desktop dashboard. Explore more screenshots in the platform repository.</sub>
 
 </div>
 
----
+## The PocketMC ecosystem
 
-## Community & Support
+| Project | Purpose |
+| :--- | :--- |
+| [pocket-mc-windows](https://github.com/PocketMC/pocket-mc-windows) | Windows desktop server manager |
+| [pocket-mc-linux-mac](https://github.com/PocketMC/pocket-mc-linux-mac) | Cross-platform desktop server manager |
+| [pocket-mc-website](https://github.com/PocketMC/pocket-mc-website) | Official website and product information |
+| [pocket-mc-telemetry](https://github.com/PocketMC/pocket-mc-telemetry) | Public telemetry dashboard and aggregate usage visualizations |
+| [.github](https://github.com/PocketMC/.github) | Organization profile and community configuration |
 
-* **Discord Community:** [discord.gg/mWdMr8Mc2m](https://discord.gg/mWdMr8Mc2m)
-* **Reddit:** [r/PocketMC](https://www.reddit.com/r/PocketMC/)
-* **YouTube:** [@OfficialPocketMC](https://www.youtube.com/@OfficialPocketMC)
-* **Instagram:** [@thepocketmc](https://www.instagram.com/thepocketmc)
-* **Donate:** [Buy Me A Coffee](https://www.buymeacoffee.com/sahaj33)
+Explore the [live telemetry dashboard](https://pocketmc.github.io/pocket-mc-telemetry/) for ecosystem activity and adoption metrics.
 
----
+## What we believe in
 
-## License & Disclaimer
+- **Local-first:** keep your server files and worlds on hardware you control.
+- **Accessible by design:** make server hosting approachable without sacrificing advanced controls.
+- **Reliability matters:** prioritize safe downloads, recoverable updates, backups, and clear diagnostics.
+- **Open development:** welcome contributions, feedback, and transparent discussions.
 
-PocketMC desktop applications and ecosystem tools are licensed under the [MIT License](https://github.com/PocketMC/pocket-mc-windows/blob/master/LICENSE).
+## Contribute
 
-PocketMC is an independent open-source project. PocketMC is not affiliated with Mojang, Microsoft, Minecraft, PaperMC, Fabric, Forge, NeoForge, PocketMine-MP, Modrinth, CurseForge, Poggit, Adoptium, Cloudflare, or Playit.gg. Minecraft and related trademarks belong to their respective owners.
+Whether you write code, report bugs, improve documentation, test releases, or help other players, you can contribute to PocketMC.
+
+- [Windows issues](https://github.com/PocketMC/pocket-mc-windows/issues) · [Windows contributing guide](https://github.com/PocketMC/pocket-mc-windows/blob/master/CONTRIBUTING.md)
+- [Linux & macOS issues](https://github.com/PocketMC/pocket-mc-linux-mac/issues)
+- [Join the Discord community](https://discord.gg/mWdMr8Mc2m)
+- [Security reporting](https://github.com/PocketMC/pocket-mc-windows/blob/master/SECURITY.md)
+
+For development, follow the platform-specific build and testing instructions. For significant changes, open an issue to discuss the approach before submitting a pull request.
+
+## License & independence
+
+The Windows desktop application is released under the [MIT License](https://github.com/PocketMC/pocket-mc-windows/blob/master/LICENSE). Refer to individual repositories for their licensing terms.
+
+PocketMC is an independent project and is not affiliated with or endorsed by Mojang or Microsoft. Minecraft and third-party trademarks belong to their respective owners. Optional integrations may require separate accounts, API keys, or service terms.
 
 ---
 
 <div align="center">
 
-<img src="assets/logo.png" alt="PocketMC Logo" width="80" />
+**Build servers locally. Manage them cleanly. Keep your worlds yours.**
 
-### Build servers locally. Manage them cleanly. Keep your worlds yours.
+[![Support PocketMC](https://img.shields.io/badge/Support-PocketMC-FFDD00?style=for-the-badge&logo=buy-me-a-coffee&logoColor=black)](https://www.buymeacoffee.com/sahaj33)
 
 </div>
